@@ -43,7 +43,8 @@ export default function ContactPage() {
                   const content = item.href ? (
                     <a
                       href={item.href}
-                      className="hover:text-red-600 transition-colors">
+                      className="hover:text-red-600 transition-colors"
+                    >
                       {item.text}
                     </a>
                   ) : (
@@ -80,7 +81,8 @@ export default function ContactPage() {
                     <div>
                       <label
                         htmlFor="name"
-                        className="block text-sm font-medium text-slate-700 mb-1">
+                        className="block text-sm font-medium text-slate-700 mb-1"
+                      >
                         Full Name
                       </label>
                       <input
@@ -94,7 +96,8 @@ export default function ContactPage() {
                     <div>
                       <label
                         htmlFor="email"
-                        className="block text-sm font-medium text-slate-700 mb-1">
+                        className="block text-sm font-medium text-slate-700 mb-1"
+                      >
                         Email Address
                       </label>
                       <input
@@ -110,7 +113,8 @@ export default function ContactPage() {
                   <div>
                     <label
                       htmlFor="subject"
-                      className="block text-sm font-medium text-slate-700 mb-1">
+                      className="block text-sm font-medium text-slate-700 mb-1"
+                    >
                       Subject
                     </label>
                     <input
@@ -125,7 +129,8 @@ export default function ContactPage() {
                   <div>
                     <label
                       htmlFor="message"
-                      className="block text-sm font-medium text-slate-700 mb-1">
+                      className="block text-sm font-medium text-slate-700 mb-1"
+                    >
                       Message
                     </label>
                     <textarea
@@ -133,13 +138,15 @@ export default function ContactPage() {
                       id="message"
                       rows={5}
                       required
-                      className="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all shadow-sm"></textarea>
+                      className="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all shadow-sm"
+                    ></textarea>
                   </div>
                   {/* Submit Button */}
                   <div>
                     <button
                       type="submit"
-                      className="group w-full inline-flex items-center justify-center bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-bold transition-all duration-300 shadow-lg hover:shadow-red-500/30 hover:-translate-y-0.5">
+                      className="group w-full inline-flex items-center justify-center bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-bold transition-all duration-300 shadow-lg hover:shadow-red-500/30 hover:-translate-y-0.5"
+                    >
                       <Send className="w-5 h-5 mr-2 transform group-hover:-rotate-12 transition-transform" />
                       Send Message
                     </button>
@@ -152,14 +159,14 @@ export default function ContactPage() {
             <div className="lg:sticky lg:top-24 h-[500px] lg:h-auto">
               <div className="w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                 <iframe
-                  src="https://www.google.com/maps/embed/v1/place?q=Suru+Alaba+Market,+Lagos+-+Badagry+Expressway,+Alaba,+Lagos,+Nigeria&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
                   allowFullScreen={true}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="filter grayscale-[80%] hover:filter-none transition-all duration-500 ease-in-out"></iframe>
+                  className="filter grayscale-[80%] hover:filter-none transition-all duration-500 ease-in-out"
+                ></iframe>
               </div>
             </div>
           </div>
